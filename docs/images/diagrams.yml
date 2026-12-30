@@ -1,0 +1,23 @@
+# The content of each image. The style and the icons live in SVN11X/standards. Never edit an SVG by hand.
+# From a clone of standards: python scripts/diagrams.py build --folder ../test_dk_data_analyst/docs/images
+
+diagrams:
+  capture-question:
+    format: capture
+    file: question
+    date: 2026-12-30
+    title: {es: "¿Cómo se ve una pregunta?", en: "What does a question look like?"}
+    alt:
+      es: "Una pregunta sobre Databricks con cuatro opciones y botones para pedir otra, comprobar o ver la solución."
+      en: "A question about Databricks with four options and buttons to get another, check it or see the solution."
+
+  how-it-works:
+    format: steps
+    title: {es: "¿Cómo se practica?", en: "How do you practice?"}
+    alt:
+      es: "La página muestra una pregunta al azar, tú eliges una opción y ves la respuesta con su explicación."
+      en: "The page shows a random question, you pick an option and see the answer with its explanation."
+    cards:
+      - {role: neutral, icon: question, es: ["Pregunta", "al azar"], en: ["Question", "at random"]}
+      - {role: person, icon: request, es: ["Eliges", "una opción"], en: ["You pick", "an option"]}
+      - {role: ok, icon: approved, es: ["Respuesta", "y explicación"], en: ["Answer", "and explanation"]}
